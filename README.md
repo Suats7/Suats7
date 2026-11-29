@@ -1,8 +1,10 @@
 ### Selam, ben Suat
 
-Web tarafında etkileşimli arayüzler ve yapay zeka ajanlarıyla uğraşıyorum. Şu aralar TypeScript, React ve Three.js üzerine çalışıyorum.
+Web tarafında etkileşimli arayüzler, tarayıcı içi güvenlik araçları ve yapay zeka ajanlarıyla uğraşıyorum. Şu aralar TypeScript, React, Web Crypto ve Three.js üzerine çalışıyorum.
 
 #### Projeler
+- **[ghosttype](https://github.com/Suats7/ghosttype)** ([Canlı Demo](https://suats7.github.io/ghosttype/)) — Şifreyi bilse bile yazım ritminden yetkisiz kullanıcıları ve botları yakalayan %100 tarayıcı-içi klavye biyometrisi laboratuvarı (`Web Crypto PBKDF2-SHA256`).  
+  [![CI](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml/badge.svg)](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml)
 - **[repoguard](https://github.com/Suats7/repoguard)** ([Canlı Demo](https://suats7.github.io/repoguard/)) — GitHub depolarını güvenlik, CI/CD, kod kalitesi ve dokümantasyon açısından canlı denetleyen mühendislik aracı.  
   [![CI](https://github.com/Suats7/repoguard/actions/workflows/ci.yml/badge.svg)](https://github.com/Suats7/repoguard/actions/workflows/ci.yml)
 - **[sanal-ofis](https://github.com/Suats7/sanal-ofis)** ([Canlı Demo](https://suats7.github.io/sanal-ofis/)) — Tarayıcıda çalışan 3D çoklu AI ajan çalışma alanı (Gemini, Qwen, DeepSeek).  
@@ -10,4 +12,4 @@ Web tarafında etkileşimli arayüzler ve yapay zeka ajanlarıyla uğraşıyorum
 - **[Tokat Topçam Taksi](https://tokattopcamtaksi.com.tr/)** — Tokat Merkez için yerel SEO, `TaxiService` JSON-LD ve Netlify güvenlik başlıklarıyla yayınlanan kurumsal web sitesi.
 
 #### Kullandıklarım
-`TypeScript` · `React` · `Three.js` · `Tailwind CSS` · `HTML5` · `CSS3` · `Node.js` · `Vite` · `GitHub Actions`
+`TypeScript` · `React` · `Web Crypto API` · `Three.js` · `Tailwind CSS` · `HTML5` · `CSS3` · `Vite` · `Vitest` · `GitHub Actions`
