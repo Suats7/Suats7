@@ -3,6 +3,8 @@
 Web tarafında etkileşimli arayüzler, tarayıcı içi güvenlik araçları ve yapay zeka ajanlarıyla uğraşıyorum. Şu aralar TypeScript, React, Web Crypto ve Three.js üzerine çalışıyorum.
 
 #### Projeler
+- **[kpss-akilli-atama-asistani](https://github.com/Suats7/kpss-akilli-atama-asistani)** — 3 resmî merkezden canlı veri toplayan, 8 kriterli deterministik eşleştirme, What-If simülatörü, 30 tercih takibi ve çok kanallı bildirim sunan tam kapsamlı KPSS kariyer platformu (`FastAPI`, `React 19`, `PostgreSQL`).  
+  [![CI](https://github.com/Suats7/kpss-akilli-atama-asistani/actions/workflows/ci.yml/badge.svg)](https://github.com/Suats7/kpss-akilli-atama-asistani/actions/workflows/ci.yml)
 - **[ghosttype](https://github.com/Suats7/ghosttype)** ([Canlı Demo](https://suats7.github.io/ghosttype/)) — Şifreyi bilse bile yazım ritminden yetkisiz kullanıcıları ve botları yakalayan %100 tarayıcı-içi klavye biyometrisi laboratuvarı (`Web Crypto PBKDF2-SHA256`).  
   [![CI](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml/badge.svg)](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml)
 - **[repoguard](https://github.com/Suats7/repoguard)** ([Canlı Demo](https://suats7.github.io/repoguard/)) — GitHub depolarını güvenlik, CI/CD, kod kalitesi ve dokümantasyon açısından canlı denetleyen mühendislik aracı.  
