@@ -19,4 +19,4 @@ Web tarafında etkileşimli arayüzler, tarayıcı içi güvenlik araçları ve 
 
 #### İletişim
 
-[![Email](https://img.shields.io/badge/Email-saribugasuat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saribugasuat@gmail.com)
+[![Email](https://img.shields.io/badge/Email-saribugasuat%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:saribugasuat@gmail.com)
