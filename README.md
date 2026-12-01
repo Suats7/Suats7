@@ -11,5 +11,12 @@ Web tarafında etkileşimli arayüzler, tarayıcı içi güvenlik araçları ve 
   [![sauron-guard](https://github.com/Suats7/sanal-ofis/actions/workflows/sauron-guard.yml/badge.svg)](https://github.com/Suats7/sanal-ofis/actions/workflows/sauron-guard.yml) [![unit-tests](https://github.com/Suats7/sanal-ofis/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/Suats7/sanal-ofis/actions/workflows/unit-tests.yml)
 - **[Tokat Topçam Taksi](https://tokattopcamtaksi.com.tr/)** — Tokat Merkez için yerel SEO, `TaxiService` JSON-LD ve Netlify güvenlik başlıklarıyla yayınlanan kurumsal web sitesi.
 
-#### Kullandıklarım
-`TypeScript` · `React` · `Web Crypto API` · `Three.js` · `Tailwind CSS` · `HTML5` · `CSS3` · `Vite` · `Vitest` · `GitHub Actions`
+#### Languages and Tools
+
+[![Languages and Tools](https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,ts,js,react,threejs,html,css,tailwind,vite,vitest,postgres,sqlite,redis,docker,nginx,git,githubactions&theme=dark&perline=10)](https://skillicons.dev)
+
+Web Crypto API
+
+#### İletişim
+
+[![Email](https://img.shields.io/badge/Email-saribugasuat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saribugasuat@gmail.com)
