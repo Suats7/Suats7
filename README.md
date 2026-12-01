@@ -15,7 +15,7 @@ Web tarafında etkileşimli arayüzler, tarayıcı içi güvenlik araçları ve 
 
 [![Languages and Tools](https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,ts,js,react,threejs,html,css,tailwind,vite,vitest,postgres,sqlite,redis,docker,nginx,git,githubactions&theme=dark&perline=10)](https://skillicons.dev)
 
-Web Crypto API
+`Web Crypto API`
 
 #### İletişim
 
